@@ -110,3 +110,4 @@ Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file co
 * The "content_modified" field contains a timestamp, representing the time when the `archive`, `comments`, or `notes` objects of the archive were modified.
 * The "pos" field contains the relative order of the item in the user interface.
 
+In the export layout, items should be sorted in a such way, that no descendant appears before its parent object.
