@@ -79,9 +79,9 @@ Contains metadata of a shelf, folder, bookmark, or archive.
   "todo_state":       "TODO",                             // String, optional
   "todo_date":        "2022-02-22",                       // String, optional
   "details":          "TODO details",                     // String, optional  
-  "date_added":       1570076393657,                      // String, mandatory 
-  "date_modified":    1663500045342,                      // String, mandatory
-  "content_modified": 1663500045342,                      // String, optional
+  "date_added":       1570076393657,                      // Integer, mandatory 
+  "date_modified":    1663500045342,                      // Integer, mandatory
+  "content_modified": 1663500045342,                      // Integer, optional
   "has_icon":         true,                               // Boolean, optional
   "has_comments":     false,                              // Boolean, optional
   "has_notes":        false,                              // Boolean, optional
