@@ -40,6 +40,7 @@ Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file co
   "contains":  "everything",                         // String, mandatory
   "generator": "Scrapyard",                          // String, optional
   "uuid":      "620B64F084BA449A953FC80EEC4F8D27",   // String, mandatory
+  "name":      "default",                            // String, optional 
   "entities":  1000,                                 // Integer, mandatory   
   "timestamp": 1645554142000,                        // Integer, mandatory   
   "date":      "2022-02-22T22:22:22.222"             // String, optional  
@@ -55,6 +56,7 @@ Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file co
 * The "contains" field designates the type of `item` objects contained inside the file:
    * "everything" - the contained `item` object may be of type "shelf".
    * "shelf" - the file represent an export of a single shelf, there are no `item` objects of type "shelf".
+* The "name" field contains the original name of the exported shelf.
 * The "entities" field contains the number of objects in the file.
 * The "timestamp" field contains a [timestamp](https://en.wikipedia.org/wiki/Unix_time) (ms) of the last modification.
 * The "date" field contains a human-readable date of the last modification and is optional.
