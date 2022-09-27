@@ -1,3 +1,3 @@
 ## JSON Scrapbook File Format
 
-### Scrapbooking for 2020s
+**Scrapbooking for 2020s**
