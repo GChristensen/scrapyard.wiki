@@ -85,6 +85,7 @@ Contains metadata of a shelf, folder, bookmark, or archive.
   "has_icon":         true,                               // Boolean, optional
   "has_comments":     false,                              // Boolean, optional
   "has_notes":        false,                              // Boolean, optional
+  "is_site":          false,                              // Boolean, optional
   "pos":              1                                   // Integer, optional
 }
 ```
@@ -113,7 +114,7 @@ Contains metadata of a shelf, folder, bookmark, or archive.
 * The "size" field contains an approximate size of the archive in bytes.
 * The "date_modified" field contains a timestamp representing the time when the `item` object of the archive was modified.
 * The "content_modified" field contains a timestamp representing the time when the `archive`, `comments`, or `notes` objects of the archive were modified.
-* The "pos" field contains the relative order of the item in the user interface.
+* The "is_site" field is set for the folders that contain pages created during site capture.
 
 In the export layout, items are sorted in a such way, that no descendant appears before its parent object.
 
