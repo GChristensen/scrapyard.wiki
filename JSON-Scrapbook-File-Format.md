@@ -54,8 +54,8 @@ Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file co
    * "index"
    * "export"
 * The "contains" field designates the type of `item` objects contained inside the file:
-   * "everything" - the contained `item` object may be of type "shelf".
-   * "shelf" - the file represent an export of a single shelf, there are no `item` objects of type "shelf".
+   * "shelves" - the contained `item` object may be of type "shelf".
+   * "folders" - the file represent an export of a single shelf, there are no `item` objects of type "shelf".
 * The "name" field contains the original name of the exported shelf.
 * The "entities" field contains the number of objects in the file.
 * The "timestamp" field contains a [timestamp](https://en.wikipedia.org/wiki/Unix_time) (ms) of the last modification.
