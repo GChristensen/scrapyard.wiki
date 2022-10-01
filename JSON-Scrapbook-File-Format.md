@@ -111,7 +111,7 @@ Contains metadata of a shelf, folder, bookmark, or archive.
     * "files":
        * Index layout: the archive is unpacked, its files are stored in the `archive` subfolder.
        * Export layout: the `archive` object contains a JSON string with the Base64-encoded bytes of a [ZIP-archive](https://en.wikipedia.org/wiki/ZIP_(file_format)).
-    NOTE: Scrapyard was designed to store everything in IndexedDB and creates packed archives, 
+NOTE: Scrapyard was designed to store everything in IndexedDB and creates packed archives, 
     where all resources are embedded into a single HTML-file. It also can load unpacked archives imported from the legacy ScrapBook.
 * The "size" field contains an approximate size of the archive in bytes.
 * The "date_modified" field contains a timestamp representing the time when the `item` object of the archive was modified.
