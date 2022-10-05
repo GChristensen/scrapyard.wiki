@@ -75,7 +75,7 @@ in a single [JSON-lines](https://jsonlines.org/) file, one per line in the follo
    * "export"
 * The "contains" field designates the type of `item` objects contained inside the file:
    * "shelves" - the contained `item` object may be of type "shelf".
-   * "folders" - the file represent an export of a single shelf, there are no `item` objects of type "shelf".
+   * "folders" or missing - the file represent an export of a single shelf, there are no `item` objects of type "shelf".
 * The "name" field contains the original name of the exported shelf.
 * The "entities" field contains the number of objects in the file.
 * The "timestamp" field contains a [timestamp](https://en.wikipedia.org/wiki/Unix_time) (ms) of the last modification.
@@ -122,7 +122,7 @@ Contains metadata of a shelf, folder, bookmark, or archive.
     * "notes"
 * The "is_site" field is set for the folders that contain pages created during site capture.
 * The "contains" field may take the following values: 
-    * "text":
+    * "text" or missing:
        * Index layout: the `archive_content.blob` file contains UTF-8-encoded text.
        * Export layout: the `archive` object contains a JSON string that does not require any encoding.
     * "bytes":
