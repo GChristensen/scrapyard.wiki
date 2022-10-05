@@ -22,8 +22,6 @@ There are two physical file layouts in the JSON Scrapbook file format:
 * The `index` layout is optimal for synchronization through a cloud service. 
 Files in this layout contain only the `item` objects (described below). Archived items themselves are stored as multiple files in their dedicated directories. 
 
-##### Index physical file layout
-
 The following listing demonstrates a possible index physical file layout.
 
 ```
