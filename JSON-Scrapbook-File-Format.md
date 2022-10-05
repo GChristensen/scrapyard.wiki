@@ -9,24 +9,46 @@ This page describes the JSON Scrapbook file format of the [Scrapyard](https://gc
 Although the RDF file format of the legacy ScrapBook browser add-on is widely accepted, it has some inherent drawbacks:
 
 * It is not possible to store arbitrary structured data with the archived item. For example, notes in a rich-text format or archive index.
-* There is no top-level partitioning, so multiple RDF files are necessary to represent different domains of folders and archived items.
+* There is no top-level partitioning, so multiple RDF files are necessary to represent different domains of the content.
 * It is not possible to easily export and import a dedicated subset of the archived items.
 
 The JSON Scrapbook file format described here is intended to address these shortcomings, also providing efficiency and extensibility.
 
 ### Physical File Layouts
 
+Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file contains metadata on its first line.
+
 There are two physical file layouts in the JSON Scrapbook file format: 
 * The `index` layout is optimal for synchronization through a cloud service. 
 Files in this layout contain only the `item` objects (described below). Archived items themselves are stored as multiple files in their dedicated directories. 
+
+##### Index physical file layout
+
+The following listing demonstrates a possible index physical file layout.
+
+```
+.
+├── index.jsbk
+└── objects
+    └── 50593137CE5046BCA0A580B0A00430E9
+        ├── archive
+        │   ├── favicon.ico
+        │   └── index.html
+        ├── archive_content.blob
+        ├── archive_index.json
+        ├── comments.json
+        ├── comments_index.json
+        ├── icon.json
+        ├── item.json
+        ├── notes.json
+        └── notes_index.json
+```
+
 * The `export` layout is optimal for bulk export. In this layout, all archived items are stored
 in a single [JSON-lines](https://jsonlines.org/) file, one per line in the following form:
 ```
 {object_name: {JSON representation}, ...}
 ```
-
-Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file contains metadata on its first line.
-
 
 ### Objects
 
@@ -214,26 +236,4 @@ Contains text index of the notes.
 ##### Notes
 
 Omitted in the export file layout.
-
-### Index physical file layout
-
-The following listing demonstrates a possible index physical file layout.
-
-```
-.
-├── index.jsbk
-└── objects
-    └── 50593137CE5046BCA0A580B0A00430E9
-        ├── archive
-        │   ├── favicon.ico
-        │   └── index.html
-        ├── archive_content.blob
-        ├── archive_index.json
-        ├── comments.json
-        ├── comments_index.json
-        ├── icon.json
-        ├── item.json
-        ├── notes.json
-        └── notes_index.json
-```
 
