@@ -98,6 +98,7 @@ Contains metadata of a shelf, folder, bookmark, or archive.
   "tags":             "comma,separated",                  // String, optional 
   "todo_state":       "TODO",                             // String, optional
   "todo_date":        "2022-02-22",                       // String, optional
+  "todo_pos":         0,                                  // Integer, optional
   "details":          "TODO details",                     // String, optional  
   "date_added":       1570076393657,                      // Integer, mandatory 
   "date_modified":    1663500045342,                      // Integer, mandatory
