@@ -8,7 +8,7 @@ This page describes the JSON Scrapbook file format of the [Scrapyard](https://gc
 
 Although the RDF file format of the legacy ScrapBook browser add-on is widely accepted, it has some inherent drawbacks:
 
-* It is not possible to store arbitrary structured data with the archived item. For example, notes in a rich-text format or archive index.
+* It is not possible to store arbitrary structured data along with the archived item. For example, notes in a rich-text format or archive index.
 * There is no top-level partitioning, so multiple RDF files are necessary to represent different domains of the content.
 * It is not possible to easily export and import a dedicated subset of the archived items.
 
