@@ -16,7 +16,7 @@ The JSON Scrapbook file format described here is intended to address these short
 
 ### Physical File Layouts
 
-Files of the JSON Scrapbook format have the `.jsbk` file extension. Each file contains metadata on its first line.
+Files of the JSON Scrapbook format contain [JSON lines](https://jsonlines.org) files and have the `.jsbk` file extension. Each file contains metadata on its first line.
 
 There are two physical file layouts: 
 * The `index` layout is optimal for synchronization through a cloud service. 
